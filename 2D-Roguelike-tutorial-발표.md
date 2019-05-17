@@ -14,5 +14,5 @@
 
 + UI 코드 추가
     + GameManager에 field 추가
-        - public float levelStartDelay = 2f;
-        - private Text levelText;
+        - `public float levelStartDelay = 2f;`
+        - `private Text levelText;`
