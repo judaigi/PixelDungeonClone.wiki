@@ -14,18 +14,20 @@
 
 + UI 코드 추가
     + GameManager에 field 추가
-        - `public float levelStartDelay = 2f;`
-        - `private Text levelText;`
-        - `private GameObject levelImage;`
+
+        public float levelStartDelay = 2f;`
+        private Text levelText;`
+        private GameObject levelImage;`
+        
     + GameManager에서 초기화 추가
-    
-          void InitGame()
-          {
-              doingSetup = true;
-              levelImage = GameObject.Find("LevelImage");
-              levelText = GameObject.Find("LevelText").GetComponent<Text>();
-              levelText.text = "Day " + level;
-              levelImage.SetActive(true);
-              Invoke("HideLevelImage", levelStartDelay);
-              ...
-          }
+
+        void InitGame()
+        {
+            doingSetup = true;
+            levelImage = GameObject.Find("LevelImage");
+            levelText = GameObject.Find("LevelText").GetComponent<Text>();
+            levelText.text = "Day " + level;
+            levelImage.SetActive(true);
+            Invoke("HideLevelImage", levelStartDelay);
+            ...
+        }
