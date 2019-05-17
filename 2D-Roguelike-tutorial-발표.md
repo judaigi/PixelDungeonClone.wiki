@@ -6,6 +6,6 @@
         - 색깔을 Black으로 변경
         - 화면 전체 Stretch
     + Level 표시 Text 추가
-        - 화면 Center에 Anchor
+        - 화면 Center에 Anchor 위치
     + Food 표시 Text 추가
         - 
