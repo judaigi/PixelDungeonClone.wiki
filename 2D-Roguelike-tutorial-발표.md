@@ -8,4 +8,4 @@
     + Level 표시 Text 추가
         - 화면 Center에 Anchor 위치
     + Food 표시 Text 추가
-        - 
+        - ㄹㅇㄴㅁㄹㅇ
