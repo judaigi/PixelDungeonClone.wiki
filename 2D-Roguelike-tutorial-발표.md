@@ -18,7 +18,7 @@
         - `private Text levelText;`
         - `private GameObject levelImage;`
     + GameManager에서 초기화 추가
-        - `            //While doingSetup is true the player can't move, prevent player from moving while title card is up.
+            //While doingSetup is true the player can't move, prevent player from moving while title card is up.
             doingSetup = true;
             
             //Get a reference to our image LevelImage by finding it by name.
