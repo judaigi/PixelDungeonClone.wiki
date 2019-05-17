@@ -1,5 +1,4 @@
 ## 4. Architecture and Polish 
-
 1. Adding UI & Level Transitions
     + UI 요소 추가
         + 빈 Image 추가
