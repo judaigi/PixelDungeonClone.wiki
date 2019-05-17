@@ -18,6 +18,7 @@
         - `private Text levelText;`
         - `private GameObject levelImage;`
     + GameManager에서 초기화 추가
+    
           void InitGame()
           {
               doingSetup = true;
