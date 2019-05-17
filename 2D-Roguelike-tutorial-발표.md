@@ -7,5 +7,12 @@
         - 화면 전체 Stretch
     + Level 표시 Text 추가
         - 화면 Center에 Anchor 위치
+        - Overflow 설정
     + Food 표시 Text 추가
-        - ㄹㅇㄴㅁㄹㅇ
+        - 화면 Bottom에 Anchor 위치
+        - Overflow 설정
+
++ UI 코드 추가
+    + GameManager에 field 추가
+        - public float levelStartDelay = 2f;
+        - private Text levelText;
