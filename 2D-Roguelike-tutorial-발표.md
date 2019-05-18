@@ -2,6 +2,9 @@
 ### 1. Adding UI & Level Transitions
 
 + UI 요소 추가
+
+    ![UI](https://user-images.githubusercontent.com/10878990/57962871-8743e480-7957-11e9-8974-7a2854bd35eb.PNG)
+
     + 빈 Image 추가
         - 색깔을 Black으로 변경
         - 화면 전체 Stretch
