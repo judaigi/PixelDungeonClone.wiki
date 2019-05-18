@@ -11,6 +11,7 @@
     + Food 표시 Text 추가
         - 화면 Bottom에 Anchor 위치
         - Overflow 설정
+    + Anchor 설정 시 'Alt' 키 누르며 설정
 
 + UI 코드 추가
     + GameManager에 field 추가
@@ -96,6 +97,8 @@
           }
 
 + 논의할 만한 것들
+    + Food Text 갱신을 OnTriggerEnter2D에서 바로 하는 이슈
+        + UI 코드에서 Player 정보를 가져와서 표시하는 것이 나을 수 있다.
 
 ### 2. Audio and Sound Manager
 
@@ -229,6 +232,9 @@
           }
 
 + 논의할 만한 것들
+    + Player, Enemy, Wall의 Effect Asset을 List로 지정하는 것이 낫지 않을까?
+        + `SoundManager.instance.RandomizeSfx(soundList.ToArray());`
+    + 3D 게임의 경우 AudioSource가 실제 소리를 내는 Object에 달려 있어야 3D 사운드가 난다.
 
 ### 3. Adding Mobile Controls
 
@@ -268,5 +274,9 @@
       }
 
 + 논의할 만한 것들
-
+    + touchOrigin을 nullable로 하는 것이 낫지 않을까?
+        + https://docs.microsoft.com/ko-kr/dotnet/csharp/programming-guide/nullable-types/using-nullable-types
+        + `private Vector2? touchOrigin = null;`
+        + `if (... && touchOrigin.HasValue)`
+        + `float x = touchEnd.x - touchOrigin.Value.x;` or `if (... && touchOrigin is Vector2 origin)`
 
