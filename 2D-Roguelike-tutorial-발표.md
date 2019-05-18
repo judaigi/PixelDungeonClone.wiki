@@ -15,6 +15,7 @@
         - 화면 Bottom에 Anchor 위치
         - Overflow 설정
     + Anchor 설정 시 'Alt' 키 누르며 설정
+    + Hierarchy 상의 위치에 따라서 표시 순서 바뀜
 
 + UI 코드 추가
     + GameManager에 field 추가
@@ -23,6 +24,9 @@
           private Text levelText;
           private GameObject levelImage;
 
+    + 게임 플레이 중이 아닐 때 levelImage와 levelText 표시
+    + 그 외에는 foodText 표시
+    + foodText는 필요한 곳에서 직접 수정
     + GameManager에 초기화 추가
 
           void InitGame()
@@ -245,6 +249,8 @@
 
       private Vector2 touchOrigin = -Vector2.one; //Used to store location of screen touch origin for mobile controls.
 
++ 터치점을 가져와서 터치 방향을 확인
+    + 상하, 좌우 여부 결정
 + Player에 코드 추가
 
       private void Update ()
